@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+  <h1>Practice 3</h1>
+  <p>Enter the same password twice:</p>
+
+  Password: <input type="password" id="p1"><br><br>
+  Re-enter: <input type="password" id="p2"><br><br>
+
+  <button onclick="checkPass()">Check Passwords</button>
+
+  <script>
+    function checkPass() {
+      let p1 = document.getElementById("p1").value;
+      let p2 = document.getElementById("p2").value;
+
+      if (p1.length < 8) {
+        alert("Password must be at least 8 characters.");
+      } else if (p1 !== p2) {
+        alert("Passwords do not match.");
+      } else {
+        alert("Passwords match!");
+      }
+    }
+  </script>
+</body>
+</html>

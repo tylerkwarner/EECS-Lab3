@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+  <p id="myPara" style="border: 3px solid black; padding: 10px;">
+    This is the paragraph for the practice 2 of lab 3.
+  </p>
+
+  <p>
+    Border R(0-255): <input id="borderR" type="text"><br>
+    Border G(0-255): <input id="borderG" type="text"><br>
+    Border B(0-255): <input id="borderB" type="text"><br>
+    Border Width: <input id="borderW" type="text"><br>
+    Background R(0-255): <input id="bgR" type="text" <title>Practice 3 — Password Verification</title>><br>
+    Background G(0-255): <input id="bgG" type="text"><br>
+    Background B(0-255): <input id="bgB" type="text"><br>
+  </p>
+
+  <button onclick="changeColor()">Change the color!</button>
+
+  <script>
+    function changeColor() {
+      let br = document.getElementById("borderR").value;
+      let bg = document.getElementById("borderG").value;
+      let bb = document.getElementById("borderB").value;
+      let bw = document.getElementById("borderW").value;
+
+      let r = document.getElementById("bgR").value;
+      let g = document.getElementById("bgG").value;
+      let b = document.getElementById("bgB").value;
+
+      let p = document.getElementById("myPara");
+      p.style.borderColor = "rgb(" + br + "," + bg + "," + bb + ")";
+      p.style.borderWidth = bw + "px";
+      p.style.backgroundColor = "rgb(" + r + "," + g + "," + b + ")";
+    }
+  </script>
+</body>
+</html>
